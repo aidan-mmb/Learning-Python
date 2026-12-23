@@ -48,3 +48,10 @@ average = (19*3 + 20 + 22 + 24*3 + 25*2 + 26*2)/12
 range = max - min
 min_to_average = abs(min - average)
 max_to_avergae = abs(max - average)
+
+countries = ['a', 'b', 'c', 'd', 'e', 'f', 'g']
+middle_country = countries[int(len(countries)/2)]
+first_half = countries[0:(int(len(countries)/2)+1)]
+second_half = countries[(int(len(countries)/2)+1):]
+countries_2 = ['China', 'Russia', 'USA', 'Finland', 'Sweden', 'Norway', 'Denmark']
+china, russia, usa, *scandic = countries_2
