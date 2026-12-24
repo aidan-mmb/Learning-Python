@@ -1,12 +1,12 @@
 # Day 9 Exercises
 
-'''age = int(input('Enter your age: '))
+age = int(input('Enter your age: '))
 if age >= 18:
     print('You are old enough to drive.')
 else:
-    print('You need', 18-age, 'more years to learn to drive')'''
+    print('You need', 18-age, 'more years to learn to drive')
 
-'''my_age = 50
+my_age = 50
 your_age = int(input('Enter your age: '))
 age_gap = abs(my_age - your_age)
 if my_age > your_age:
@@ -20,18 +20,18 @@ elif my_age < your_age:
     else:
         print('You are', age_gap, 'years older than me')
 else:
-    print('We are the same age')'''
+    print('We are the same age')
 
-'''a = int(input('Enter number one: '))
+a = int(input('Enter number one: '))
 b = int(input('Enter number two: '))
 if a>b:
     print(a, 'is greater than', b)
 elif a<b:
     print(a, 'is less than', b)
 else:
-    print(a, 'is equal to', b)'''
+    print(a, 'is equal to', b)
 
-'''grade = int(input('Enter your score: '))
+grade = int(input('Enter your score: '))
 if grade >= 90:
     print('A')
 elif grade >= 80:
@@ -41,9 +41,9 @@ elif grade >= 70:
 elif grade >= 60:
     print('D')
 else:
-    print('F')'''
+    print('F')
 
-'''month = input('Enter month: ')
+month = input('Enter month: ')
 if month == 'September' or month == 'October' or month == 'November':
     print('Autumn')
 elif month == 'December' or month == 'January' or month == 'February':
@@ -51,15 +51,15 @@ elif month == 'December' or month == 'January' or month == 'February':
 elif month == 'March' or month == 'April' or month == 'May':
     print('Spring')
 else:
-    print('Summer')'''
+    print('Summer')
 
-'''fruits = ['banana', 'orange', 'mango', 'lemon']
+fruits = ['banana', 'orange', 'mango', 'lemon']
 new_fruit = input('Enter fruit: ')
 if new_fruit in fruits:
     print('That fruit already exists in the list')
 else:
     fruits.append(new_fruit)
-    print(fruits)'''
+    print(fruits)
 
 person = {
     'first_name': 'Asabeneh',
