@@ -1,5 +1,9 @@
 # Day 10 Exercises
 
+import sys
+from pathlib import Path
+sys.path.append(str(Path(__file__).resolve().parent.parent))
+
 '''for i in range(11):
     print(i)'''
 
